@@ -9,7 +9,9 @@ The system combines material estimation for precise material costing, true image
 
 ## Problems Solved
 Inaccurate Pricing: Use of a "one-price" model where a full roll of material is charged regardless of the vehicle's actual size. 
+
 Visualization Gaps: Existing tool uses a 3D car model, which fails to show customers how a wrap will look on their actual vehicle in real-world environments. 
+
 Fragmented Administration: Documentation is often manual, involving physical copies or disjointed storage in Google Drive, leading to administrative delays. 
 
 ## System Architecture
@@ -31,7 +33,7 @@ Note: This repository uses Git LFS for large model files such as `.keras` and `.
 git lfs install
 ``` 
 
-3. Open the application notebook and files in your chosen environment, then locate NGROK_TOKEN in the  and insert your own free ngrok authtoken to create a public tunnel, allowing the local server running in the Colab environment to be accessible via a public URL. 
+3. Open the application notebook and files in your chosen environment, then locate NGROK_TOKEN in the notebook and insert your own free ngrok authtoken to create the public tunnel, allowing the local server running in the Colab environment to be accessible via a public URL. 
 
 4. Run all cells to install dependencies, load the models and create the app. You will receive a public URL to access the API endpoints. 
 
