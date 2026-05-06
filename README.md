@@ -25,13 +25,13 @@ This repository focuses on the FastAPI application designed for hosted environme
   - The FastAPI Notebook (fastapi_app_final.ipynb)
   - requirements.txt
   - requirements-torch.txt
-  - The assets folder containing .keras file for area estimation and the LoRA weights for image generation and logo.png used for branding the generated documents
+  - The assets folder containing .keras file for area estimation and the LoRA weights for image generation and logo.png used for branding the generated documents. 
 Note: This repository uses Git LFS for large model files such as `.keras` and `.zip`. Before cloning or pulling the repository, install Git LFS:
 ```bash
 git lfs install
 ``` 
 
-3. Open the FastAPI notebook and locate NGROK_TOKEN and insert your own personal free ngrok authtoken to create a public tunnel, allowing the local server running in the Colab environment to be accessible via a public URL. 
+3. Open the application notebook and files in your chosen environment, then locate NGROK_TOKEN in the  and insert your own free ngrok authtoken to create a public tunnel, allowing the local server running in the Colab environment to be accessible via a public URL. 
 
 4. Run all cells to install dependencies, load the models and create the app. You will receive a public URL to access the API endpoints. 
 
