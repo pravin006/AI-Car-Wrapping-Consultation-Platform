@@ -1,0 +1,27 @@
+accelerate==1.9.0
+deepspeed==0.17.4
+einops==0.8.0
+transformers==4.55.0
+huggingface-hub==0.34.3
+optimum-quanto==0.2.7
+datasets==4.0.0
+omegaconf==2.3.0
+sentencepiece==0.2.0
+opencv-python==4.12.0.88
+matplotlib==3.10.5
+onnxruntime==1.22.1
+peft==0.17.0
+timm==1.0.19
+qwen_vl_utils==0.0.11
+bitsandbytes
+loguru==0.7.3
+diffusers @ git+https://github.com/huggingface/diffusers@c8eba433adf1f90d7fcc70092562ea50789ee8fb
+safetensors==0.8.0rc0
+fastapi==0.136.1
+uvicorn==0.46.0
+Pillow==11.3.0
+tensorflow==2.20.0
+numpy==2.0.2
+scikit-image==0.25.2
+reportlab==4.5.0
+pyngrok==8.1.2
